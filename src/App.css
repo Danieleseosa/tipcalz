@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-space: "Space Mono", ui-monospace, monospace;
+  --color-page: #c5e4e7;
+  --color-deep: #00474b;
+  --color-accent: #26c2ae;
+  --color-mint: #9fe8df;
+  --color-muted: #5e7a7d;
+  --color-faint: #9ebbbd;
+  --color-field: #f3f9fa;
+  --color-error: #e17457;
+  --color-off: #0d686d;
+}
